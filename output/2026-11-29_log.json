@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价3650美元了，说实话我盯着这个数字看了很久",
+    "reason": ""
+  },
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "11月29日：人类在这一天，同时按下两个按钮",
+    "reason": ""
+  }
+]
