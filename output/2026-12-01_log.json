@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价3642美元了，你上个月想买的那根金条又贵了",
+    "reason": ""
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "如果今天你穿越到12月1日，会撞见哪一幕历史现场？",
+    "reason": ""
+  }
+]
