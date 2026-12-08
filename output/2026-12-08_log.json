@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价冲到3783美元，我算完这笔账后默默关掉了购物软件",
+    "reason": ""
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "12月8日：人类同一天里最疯的六件事",
+    "reason": ""
+  }
+]
