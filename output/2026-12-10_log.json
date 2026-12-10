@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "12月10日这一天，历史为什么总在\"交接\"的缝隙里出事",
+    "reason": ""
+  }
+]
