@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价站上3712美元，你手里那点黄金该咋办？",
+    "reason": ""
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "北京零下8度还冒烟，广州人穿着短袖看雾霾，今天这天气真是各有各的难",
+    "reason": ""
+  }
+]
