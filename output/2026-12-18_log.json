@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价3671美元了，你手里那1万块闲钱，现在该不该动手？",
+    "reason": ""
+  },
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "北京零下4度还冒烟，广州16度在下雨，今天这天气我真服了",
+    "reason": ""
+  }
+]
