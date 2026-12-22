@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价冲到3603美元，你手里那点金子该不该卖？",
+    "reason": ""
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "今天这四个城市全有霾，但最坑的不是北京",
+    "reason": ""
+  }
+]
