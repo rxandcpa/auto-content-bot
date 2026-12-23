@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价冲到3590美元，你手里那点金子现在值多少钱？",
+    "reason": ""
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "12月23日：这一天，世界总在\"最安静的时刻\"出事",
+    "reason": ""
+  }
+]
