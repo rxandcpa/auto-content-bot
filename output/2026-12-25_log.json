@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价3636美元，你手里那1万块，现在该不该冲？",
+    "reason": ""
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "圣诞节全国天气吐槽：北京冻成冰棍，上海在雾霾里过洋节",
+    "reason": ""
+  }
+]
