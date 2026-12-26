@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价3636美元了，你手里那1万块，现在冲进去还是再等等？",
+    "reason": ""
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "北京零下10度，广州还在穿短袖？今天的天气有点分裂",
+    "reason": ""
+  }
+]
