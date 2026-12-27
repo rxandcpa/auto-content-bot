@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价3636美元了，你手上那点金子现在值多少钱？",
+    "reason": ""
+  },
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "如果这个上班族穿越回历史上的今天，他大概会想立刻请假回家",
+    "reason": ""
+  }
+]
