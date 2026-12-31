@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价站上3565美元，你手里那点金子该卖还是该留？",
+    "reason": ""
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "零下9度、湿度20%、霾锁三城：今天这天气，三类人最遭罪",
+    "reason": ""
+  }
+]
