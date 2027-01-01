@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价飙到3577美元，你手上那点金子现在值多少钱？",
+    "reason": ""
+  },
+  {
+    "topic": "weather",
+    "status": "ok",
+    "title": "新年第一天，这四个城市的天气集体摆烂了",
+    "reason": ""
+  }
+]
