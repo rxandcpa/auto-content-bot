@@ -1,0 +1,20 @@
+[
+  {
+    "topic": "trending",
+    "status": "skipped",
+    "title": "",
+    "reason": "no data"
+  },
+  {
+    "topic": "gold",
+    "status": "ok",
+    "title": "金价冲到3577美元，你手里那点金子现在值多少钱？",
+    "reason": ""
+  },
+  {
+    "topic": "history",
+    "status": "ok",
+    "title": "2027年1月2日，一个上班族掉进了历史的裂缝里",
+    "reason": ""
+  }
+]
